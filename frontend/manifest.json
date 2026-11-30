@@ -1,0 +1,14 @@
+{
+    "name": "Startpoint",
+    "short_name": "Startpoint",
+    "description": "Trilha de cursos gratuitos até a primeira vaga de Jovem Aprendiz.",
+    "lang": "pt-BR",
+    "start_url": "login.html",
+    "display": "standalone",
+    "background_color": "#f5f5f2",
+    "theme_color": "#ff6b0b",
+    "icons": [
+        { "src": "assets/img/icone-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "assets/img/icone-512.png", "sizes": "512x512", "type": "image/png" }
+    ]
+}

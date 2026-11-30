@@ -83,7 +83,7 @@ class Api {
         try {
             resposta = await fetch(API_URL + caminho, opcoes);
         } catch (erro) {
-            throw new Error('Não foi possível conectar ao servidor. Confira se o back-end está rodando.');
+            throw new Error('Não foi possível conectar ao servidor. Confira sua internet ou se o back-end está rodando.');
         }
 
         const json = await resposta.json();

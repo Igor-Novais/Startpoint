@@ -25,6 +25,11 @@ class Tema {
 
 new Tema();
 
+// PWA: registra o service worker (só funciona com o site aberto pelo servidor)
+if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('service-worker.js');
+}
+
 // Botões que levam para outra tela
 document.querySelectorAll('[data-ir]').forEach(botao => {
     botao.addEventListener('click', () => {
