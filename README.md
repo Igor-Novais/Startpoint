@@ -13,6 +13,7 @@ Projeto Integrador da PUC-Campinas (Programação Web + Bancos de Dados Relacion
 
 ## Tecnologias Utilizadas
 - HTML5, CSS3 e JavaScript (classes, Fetch API, localStorage)
+- PWA: manifest.json e service worker (instalar na tela inicial e abrir as telas já visitadas sem internet)
 - Node.js com Express (API REST)
 - Banco de Dados: MySQL 8
 - Autenticação: senha com hash bcrypt (biblioteca bcryptjs) e sessão com JWT
@@ -37,7 +38,10 @@ database/
 frontend/
   *.html           telas
   assets/css/      estilos de cada tela
+  assets/img/      ícones do aplicativo (PWA)
   assets/js/       scripts (api.js, comum.js, modelos.js e um arquivo por tela)
+  manifest.json    dados do aplicativo para instalar no celular (PWA)
+  service-worker.js guarda as telas para abrir sem internet (PWA)
 documentos/        entregas do projeto
 docker-compose.yml sobe o banco e a API no Docker
 ```
